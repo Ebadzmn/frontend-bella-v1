@@ -1,5 +1,5 @@
 .vercel
 dist/
 node_modules
-.env
 
+config.bat
